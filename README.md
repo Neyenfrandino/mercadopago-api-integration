@@ -1,35 +1,20 @@
 # Mercado Pago API Integration
 
-Historical backend integration project (2024) by Neyen Frandino, presented as a source-code portfolio.
+Historical backend integration project presented by Neyen Frandino as a curated source-code portfolio.
 
 ## Project overview
 
-The project explores payment integration for a web application through a REST API, using the Mercado Pago SDK to create payment preferences and HTTP requests to retrieve payment status.
+The original project explored REST API integration for creating payment preferences and retrieving payment status using the Mercado Pago SDK and HTTP requests. Historical technologies: Python, FastAPI, Pydantic, Mercado Pago SDK and HTTPX.
 
-## Technologies
+## Selected examples
 
-- Python and FastAPI
-- Mercado Pago SDK and HTTPX
-- Pydantic and environment-based configuration
+- [Payment item validation](examples/payment-item-validation.md) — original source excerpt demonstrating a data model and input validation.
+- [Integration flow](examples/integration-flow.md) — architecture of the historical payment integration.
 
-## Repository structure
+## Scope and security
 
-- `app/routers/mercado_pago.py` — API routes and SDK configuration.
-- `app/repository/mercado_pago_repo.py` — payment preference and status integration.
-- `app/schema.py` — request schemas and example data.
-- `main.py` — API application and local CORS configuration.
-- `.env.example` — configuration template without an access token.
-
-## Portfolio status
-
-This is a historical code sample, not an operational payment service. The original Git history is not included. The sample uses local addresses and example data; the provider API address is retained to illustrate the integration. No real payments, production deployment, or live credentials are required for reviewing this repository.
-
-Functional tests, dependency vulnerability audits, and authorization hardening have not been completed. Do not deploy or connect the sample to a real payment account. If experimenting locally, use only sandbox credentials and fictitious data.
+This edition contains documentation and a non-executable code excerpt only. The current branch no longer includes installation manifests, access-token templates, executable API routes, application entry points or live provider request code. No credentials, payment accounts or deployment are required to view it. Earlier portfolio commits remain in Git history; the original private repository is preserved separately. This is not a functional payment application or a guarantee of vulnerability-free software.
 
 ## Author
 
 Neyen Frandino — software development, API integrations and business process systems.
-
-## Historical dependency security notice
-
-The dependency list is historical and unpinned. No resolved dependency environment or complete vulnerability audit has been established. This repository is intended for source-code review only; do not install, run or deploy it as-is. Any future operational use requires a separate dependency resolution, security review and functional validation.
