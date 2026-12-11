@@ -1,15 +1,31 @@
-# Creaciones Vuela — Integración Mercado Pago
+# Mercado Pago API Integration
 
-Proyecto histórico de integración para portfolio (2024). API FastAPI con creación de preferencias de pago mediante el SDK de Mercado Pago y consulta de estado de pagos.
+Historical backend integration project (2024) by Neyen Frandino, presented as a source-code portfolio.
 
-## Tecnologías
-Python, FastAPI, SDK Mercado Pago, httpx y variables de entorno.
+## Project overview
 
-## Participación
-Contribuciones versionadas asociadas a Neyen Frandino en la integración.
+The project explores payment integration for a web application through a REST API, using the Mercado Pago SDK to create payment preferences and HTTP requests to retrieve payment status.
 
-## Configuración y límites
-Configurar las variables de `.env.example` en un archivo `.env` local, usando solo credenciales de prueba y datos ficticios. No se acreditan cobros reales ni funcionamiento productivo. La autorización de consultas, las pruebas funcionales y el estado del hosting requieren revisión. No desplegar con datos reales. Eliminar credenciales del árbol actual no invalida las copias históricas.
+## Technologies
 
-## Edición portfolio
-Instantánea del código histórico sin su historial Git original. Configuración exclusivamente local y datos ficticios. Pruebas funcionales no ejecutadas.
+- Python and FastAPI
+- Mercado Pago SDK and HTTPX
+- Pydantic and environment-based configuration
+
+## Repository structure
+
+- `app/routers/mercado_pago.py` — API routes and SDK configuration.
+- `app/repository/mercado_pago_repo.py` — payment preference and status integration.
+- `app/schema.py` — request schemas and example data.
+- `main.py` — API application and local CORS configuration.
+- `.env.example` — configuration template without an access token.
+
+## Portfolio status
+
+This is a historical code sample, not an operational payment service. The original Git history is not included. The sample uses local addresses and example data; the provider API address is retained to illustrate the integration. No real payments, production deployment, or live credentials are required for reviewing this repository.
+
+Functional tests, dependency vulnerability audits, and authorization hardening have not been completed. Do not deploy or connect the sample to a real payment account. If experimenting locally, use only sandbox credentials and fictitious data.
+
+## Author
+
+Neyen Frandino — software development, API integrations and business process systems.
