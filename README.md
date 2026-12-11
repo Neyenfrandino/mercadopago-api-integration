@@ -29,3 +29,7 @@ Functional tests, dependency vulnerability audits, and authorization hardening h
 ## Author
 
 Neyen Frandino — software development, API integrations and business process systems.
+
+## Historical dependency security notice
+
+The dependency list is historical and unpinned. No resolved dependency environment or complete vulnerability audit has been established. This repository is intended for source-code review only; do not install, run or deploy it as-is. Any future operational use requires a separate dependency resolution, security review and functional validation.
